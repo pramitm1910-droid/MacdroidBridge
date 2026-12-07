@@ -1,0 +1,16 @@
+name: Documentation or accessibility
+description: Flag a mistake, missing guidance or accessibility barrier on the public site.
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page and section
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What needs to change?
+      description: Share a redacted description. Include browser or assistive technology details when relevant.
+    validations:
+      required: true
