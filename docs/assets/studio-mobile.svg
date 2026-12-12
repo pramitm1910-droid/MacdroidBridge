@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 398" fill="none">
+  <title>Studio illustration of an aluminum laptop and Android phone connected by a braided red USB cable</title>
+  <defs>
+    <linearGradient id="screen" x1="0" y1="0" x2=".88" y2="1">
+      <stop stop-color="#2a3442"/><stop offset=".43" stop-color="#141b24"/><stop offset="1" stop-color="#090b11"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2=".78">
+      <stop stop-color="#576779" stop-opacity=".10"/><stop offset=".54" stop-color="#8da3bb" stop-opacity=".5"/><stop offset="1" stop-color="#1a222f" stop-opacity=".12"/>
+    </linearGradient>
+    <linearGradient id="deck" x1="0" y1="0" x2=".65" y2="1">
+      <stop stop-color="#949aa4"/><stop offset=".42" stop-color="#c1c4cb"/><stop offset=".83" stop-color="#747b87"/><stop offset="1" stop-color="#afb5bf"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2=".2">
+      <stop stop-color="#444956"/><stop offset=".42" stop-color="#848b97"/><stop offset=".78" stop-color="#bbc0ca"/><stop offset="1" stop-color="#535961"/>
+    </linearGradient>
+    <linearGradient id="pad" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#969ca6"/><stop offset="1" stop-color="#b9bec7"/>
+    </linearGradient>
+    <linearGradient id="braid" x1="0" y1="0" x2=".35" y2="1">
+      <stop stop-color="#ff9475"/><stop offset=".45" stop-color="#de402c"/><stop offset="1" stop-color="#791c18"/>
+    </linearGradient>
+    <linearGradient id="connector" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#9da2aa"/><stop offset=".35" stop-color="#454953"/><stop offset="1" stop-color="#22252c"/>
+    </linearGradient>
+    <pattern id="keys" width="14" height="9" patternUnits="userSpaceOnUse">
+      <rect x=".5" y=".5" width="12.5" height="7.4" rx="1.15" fill="#1a1e26" stroke="#0c0e12" stroke-width=".45"/>
+      <path d="M3 3h1.8" stroke="#abb4c2" stroke-width=".5" opacity=".8"/>
+      <path d="M2 1h9.5" stroke="#70727b" stroke-width=".32" opacity=".7"/>
+    </pattern>
+    <pattern id="speaker" width="2.2" height="2.2" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".34" fill="#292e38"/>
+    </pattern>
+    <clipPath id="glass"><rect x="3" y="3" width="368" height="170" rx="3.2"/></clipPath>
+  </defs>
+
+  <g transform="matrix(1.48 -.045 .95 .73 164 197)">
+    <rect x="-8" y="10" width="279" height="91" rx="15" fill="#202127" opacity=".18"/>
+  </g>
+  <g transform="matrix(1 -.027 .12 1 148 11)">
+    <rect x="-3" y="-2" width="380" height="185" rx="6.5" fill="#13161c" stroke="#515763" stroke-width="1.4"/>
+    <rect x="3" y="3" width="368" height="170" rx="3.2" fill="url(#screen)"/>
+    <g clip-path="url(#glass)">
+      <path d="M-13 159.28 C78.53999999999999 9.05 205.70000000000002 16.29 384 117.65 L384 148.42 C194.48000000000002 50.68000000000001 82.28 77.83 -13 191Z" fill="url(#sheen)"/>
+      <path d="M123.42 185 C209.44000000000003 70.59 295.46000000000004 112.22 386 135.75" stroke="#93a9c3" stroke-opacity=".34" stroke-width="1.25"/>
+      <path d="M-4 121.27000000000001 C108.46 28.96 187.0 34.39 382 106.78999999999999" stroke="#a6bdd3" stroke-opacity=".36" stroke-width=".85"/>
+    </g>
+    <path d="M176.0 2h22v5q0 2-2 2h-18q-2 0-2-2z" fill="#14171d"/>
+    <circle cx="187.0" cy="6.4" r="1.15" fill="#3a4557"/>
+    <path d="M5 176h364" stroke="#858d9a" stroke-opacity=".24" stroke-width=".6"/>
+  </g>
+
+  <g transform="matrix(1.48 -.045 .95 .73 164 197)">
+    <rect x="0" y="7" width="259" height="89" rx="5.5" fill="url(#rim)" stroke="#353943" stroke-width="1.4"/>
+    <rect width="259" height="88" rx="5.5" fill="url(#deck)" stroke="#4d535d" stroke-width="1.3"/>
+    <path d="M3 83h253M7 2h245" stroke="#f3f3f4" stroke-opacity=".52" stroke-width="1.1"/>
+    <rect x="15" y="-1.8" width="228" height="4.6" rx="1.9" fill="#171b23"/>
+    <path d="M17 0h224" stroke="#7c8799" stroke-opacity=".45" stroke-width=".7"/>
+    <rect x="7" y="9" width="15" height="44" rx="1.5" fill="url(#speaker)"/>
+    <rect x="236" y="9" width="15" height="44" rx="1.5" fill="url(#speaker)"/>
+    <rect x="24" y="8" width="210" height="44" rx="3" fill="#383e4a" stroke="#616976" stroke-width=".9"/>
+    <rect x="24" y="8" width="210" height="36" rx="2.5" fill="url(#keys)"/>
+    <g fill="#1a1e26" stroke="#0c0e12" stroke-width=".5">
+      <rect x="26" y="44.4" width="13" height="6.5" rx="1"/><rect x="41" y="44.4" width="13" height="6.5" rx="1"/>
+      <rect x="56" y="44.4" width="17" height="6.5" rx="1"/><rect x="75" y="44.4" width="19" height="6.5" rx="1"/>
+      <rect x="96" y="44.4" width="73" height="6.5" rx="1"/><rect x="171" y="44.4" width="20" height="6.5" rx="1"/>
+      <rect x="193" y="44.4" width="12" height="6.5" rx="1"/><rect x="207" y="44.4" width="12" height="6.5" rx="1"/>
+      <rect x="221" y="44.4" width="11" height="6.5" rx="1"/>
+    </g>
+    <rect x="83" y="56" width="94" height="26" rx="3.1" fill="url(#pad)" stroke="#555e6e" stroke-width=".85"/>
+    <path d="M87 58h86" stroke="#d7dbe1" stroke-opacity=".62" stroke-width=".55"/>
+    <path d="M114 88h31q-2 3-5 3h-21q-3 0-5-3Z" fill="#565e6a"/>
+  </g>
+
+  <g transform="matrix(1.09 -.23 1.30 1.21 14 240)">
+    <rect x="-2" y="5" width="88" height="94" rx="10" fill="#191b20" opacity=".25"/>
+    <rect y="3" width="86" height="93" rx="9" fill="#626b78" stroke="#21252d" stroke-width="2"/>
+    <rect width="86" height="92" rx="9" fill="#12151a" stroke="#929caa" stroke-width="1.2"/>
+    <rect x="3" y="3" width="80" height="86" rx="6.8" fill="url(#screen)"/>
+    <path d="M5 71Q35 31 82 42L82 61Q43 49 5 79Z" fill="url(#sheen)"/>
+    <circle cx="43" cy="7.5" r="1.5" fill="#050608"/>
+    <path d="M34 85h18" stroke="#adb5c2" stroke-width=".8" stroke-linecap="round"/>
+  </g>
+
+  <path d="M184 327 C211 359 262 374 332 367 S503 346 520 323 Q531 292 460 284 C389 278 310 278 254 264 S136 231 173 216 L192 214" transform="translate(0 3)" stroke="#201518" stroke-opacity=".24" stroke-width="9.5" stroke-linecap="round"/>
+  <path d="M184 327 C211 359 262 374 332 367 S503 346 520 323 Q531 292 460 284 C389 278 310 278 254 264 S136 231 173 216 L192 214" stroke="#6a1716" stroke-width="8.5" stroke-linecap="round"/>
+  <path d="M184 327 C211 359 262 374 332 367 S503 346 520 323 Q531 292 460 284 C389 278 310 278 254 264 S136 231 173 216 L192 214" stroke="url(#braid)" stroke-width="6.6" stroke-linecap="round"/>
+  <path d="M184 327 C211 359 262 374 332 367 S503 346 520 323 Q531 292 460 284 C389 278 310 278 254 264 S136 231 173 216 L192 214" stroke="#ff9b81" stroke-opacity=".65" stroke-width="1.05" stroke-dasharray=".9 1.7" stroke-linecap="round"/>
+
+  <g transform="matrix(1 -.15 .15 1 188 214)">
+    <rect x="-3" y="-3.6" width="14.5" height="7.2" rx="1.8" fill="url(#connector)" stroke="#181a21" stroke-width=".7"/>
+    <path d="M9 -2h3.5v4H9" fill="#b3bac5"/>
+    <path d="M-3 0h-3" stroke="#b93624" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g transform="matrix(1 -.2 .2 1 176 322)">
+    <rect x="-5" y="-3.4" width="12" height="6.8" rx="1.8" fill="url(#connector)" stroke="#181a21" stroke-width=".7"/>
+    <path d="M-5 -2h-3v4h3" fill="#a4aab4"/>
+    <path d="M7 0h3.5" stroke="#b93624" stroke-width="4.8" stroke-linecap="round"/>
+  </g>
+</svg>

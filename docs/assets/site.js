@@ -3,7 +3,7 @@
 const root = document.documentElement;
 const appearance = document.querySelector(".theme");
 const modes = ["system", "light", "dark"];
-let mode = 0;
+let mode = Math.max(0, modes.indexOf(root.dataset.theme));
 
 if (appearance) {
   appearance.hidden = false;
@@ -50,9 +50,11 @@ if (validRepo.test(repo ?? "")) {
     if (!tag || !tagRules[channel].test(tag)) return;
     const link = document.querySelector(`[data-download="${channel}"]`);
     const pending = document.querySelector(`[data-channel="${channel}"]`);
-    if (!link || !pending) return;
-    link.href = `${base}/releases/tag/${encodeURIComponent(tag)}`;
+    if (!link) return;
+    link.href = channel === "beta"
+      ? `${base}/releases/download/${tag}/Mountora-Beta-Installer.zip`
+      : `${base}/releases/tag/${tag}`;
     link.hidden = false;
-    pending.hidden = true;
+    if (pending) pending.hidden = true;
   });
 }

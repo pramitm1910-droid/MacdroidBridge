@@ -1,24 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="MacdroidBridge — Your Android. Right in Finder.">
-  <defs>
-    <linearGradient id="surface" x2="1" y2="1"><stop stop-color="#fafaff"/><stop offset="1" stop-color="#e5e5ff"/></linearGradient>
-    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#6358dc" opacity=".13"/></pattern>
-  </defs>
-  <rect width="1200" height="630" fill="url(#surface)"/>
-  <rect x="735" width="465" height="630" fill="url(#grid)"/>
-  <rect x="77" y="98" width="56" height="56" rx="15" fill="#4f46db"/>
-  <path d="M88 134h11l11-17h12m-34 0h11l11 17h12" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
-  <g font-family="system-ui, sans-serif">
-    <text x="150" y="135" fill="#191a2f" font-size="29" font-weight="700">MacdroidBridge</text>
-    <text x="74" y="281" fill="#191a2f" font-size="77" font-weight="750" letter-spacing="-4">Your Android.</text>
-    <text x="74" y="371" fill="#4c43cb" font-size="77" font-weight="750" letter-spacing="-4">Right in Finder.</text>
-    <text x="82" y="448" fill="#535570" font-size="27">USB file browsing for Mac</text>
-  </g>
-  <rect x="751" y="165" width="372" height="278" fill="#bcbaf2" opacity=".5" rx="41"/>
-  <rect x="735" y="148" width="372" height="278" fill="#fff" stroke="#d1cff2" stroke-width="2" rx="41"/>
-  <path d="M778 152h286a40 40 0 0 1 40 40v17H738v-17a40 40 0 0 1 40-40Z" fill="#f4f4fc"/>
-  <circle cx="772" cy="180" r="5" fill="#ec8594"/><circle cx="788" cy="180" r="5" fill="#e7b85b"/><circle cx="804" cy="180" r="5" fill="#66bd97"/>
-  <rect x="793" y="257" width="33" height="91" rx="10" fill="#5148d6"/>
-  <rect x="995" y="257" width="42" height="91" rx="10" fill="#5148d6"/>
-  <path d="M817 327h45l36-46h106m-187 0h45l36 46h106" fill="none" stroke="#5148d6" stroke-linecap="round" stroke-linejoin="round" stroke-width="11"/>
-  <circle cx="898" cy="281" r="9" fill="#aaa8ff"/><circle cx="898" cy="327" r="9" fill="#aaa8ff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<title>Mountora · Your Android. Right in Finder.</title>
+<rect width="1200" height="630" fill="#1c1e23"/>
+<path d="M870 575V275c0-77 50-126 113-126 59 0 101 55 116 106 23-62 61-106 123-106 67 0 112 50 112 126v142" fill="none" stroke="#ff6548" stroke-width="28" stroke-linecap="round"/>
+<g fill="#f6f2eb" font-family="Helvetica Neue,Helvetica,sans-serif">
+<text x="78" y="115" fill="#ff8068" font-size="28" font-weight="700">Mountora</text>
+<text x="74" y="315" font-size="104" font-weight="700" letter-spacing="-6">Your Android.</text>
+<text x="74" y="433" font-size="99" font-family="Georgia,serif" font-style="italic" letter-spacing="-4">Right in Finder.</text>
+</g>
 </svg>

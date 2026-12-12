@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+<title>Mountora app icon</title>
+<defs><linearGradient id="graphite" x2=".72" y2="1"><stop stop-color="#3b3d43"/><stop offset=".63" stop-color="#202126"/><stop offset="1" stop-color="#101114"/></linearGradient><linearGradient id="red" x2="0" y2="1"><stop stop-color="#ff8c72"/><stop offset="1" stop-color="#e24029"/></linearGradient></defs>
+<rect x="7" y="7" width="114" height="114" rx="25" fill="url(#graphite)" stroke="#55565d"/>
+<g transform="translate(18 17) scale(.72)">
+<path d="M19 94V54c0-15 10-24 22-24 12 0 20 12 23 22 5-13 12-22 24-22 13 0 22 10 22 24v26" stroke="#120a09" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19 94V54c0-15 10-24 22-24 12 0 20 12 23 22 5-13 12-22 24-22 13 0 22 10 22 24v26" stroke="url(#red)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M102 78h16v11a5 5 0 0 1-5 5h-6a5 5 0 0 1-5-5z" fill="#f05c42"/><path d="M106 94h8v9h-8z" fill="#e9d4b9"/>
+</g></svg>

@@ -1,102 +1,124 @@
 <!DOCTYPE html>
-<html lang="en" data-repo="" data-release-beta="" data-release-stable="">
+<html lang="en" data-theme="light" data-repo="pramitm1910-droid/MacdroidBridge" data-release-beta="v0.1.0-beta.1" data-release-stable="">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="MacdroidBridge is a read-only Android file browser for Finder. Learn about USB browsing, file copies to Mac, compatibility and release status.">
+  <meta name="description" content="Mountora is a USB bridge for Android and Finder. Learn about USB browsing, file copies to Mac, compatibility and release status.">
   <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://pramitm1910-droid.github.io/MacdroidBridge/">
+  <meta property="og:url" content="https://pramitm1910-droid.github.io/MacdroidBridge/">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="MacdroidBridge">
-  <meta property="og:title" content="MacdroidBridge — Your Android. Right in Finder.">
-  <meta property="og:description" content="Browse Android storage over USB and copy files to your Mac. Public downloads are pending.">
-  <meta property="og:image" content="assets/social-preview.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="MacdroidBridge — Your Android. Right in Finder.">
+  <meta property="og:site_name" content="Mountora">
+  <meta property="og:title" content="Mountora — Your Android. Right in Finder.">
+  <meta property="og:description" content="Browse Android storage over USB and copy files to your Mac. Check release availability and compatibility.">
+  <meta property="og:image" content="https://pramitm1910-droid.github.io/MacdroidBridge/assets/social-preview.png">
+  <meta property="og:image:alt" content="Mountora — Your Android. Right in Finder.">
   <meta name="twitter:card" content="summary_large_image">
-  <title>MacdroidBridge — Your Android. Right in Finder.</title>
+  <title>Mountora — Your Android. Right in Finder.</title>
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/site.css">
-  <script src="assets/site.js" defer></script>
+  <link rel="stylesheet" href="assets/site.css?v=mountora-private-1">
+  <link rel="stylesheet" href="assets/film.css?v=pictures-arrival-11">
+  <script src="assets/story.js?v=through-glass-4" defer></script>
+  <script src="assets/cinema.js?v=pictures-arrival-11" defer></script>
+  <script src="assets/site.js?v=open-beta-1" defer></script>
 </head>
-<body>
+<body class="premiere">
   <a class="skip" href="#main">Skip to content</a>
   <header class="header">
     <div class="wrap bar">
-      <a class="brand" href="./" aria-current="page"><img src="assets/mark.svg" width="36" height="36" alt="">MacdroidBridge</a>
+      <a class="brand" href="./" aria-current="page"><img src="assets/mark.svg" width="36" height="36" alt="">Mountora</a>
       <nav aria-label="Main navigation">
-        <a href="#features">Features</a><a href="guide.html">Guide</a><a href="guide.html#support">Support</a>
+        <button class="try-finder" type="button" hidden>Try Finder</button><noscript><a href="#native">Finder walkthrough</a></noscript><a href="guide.html">Guide</a><a href="guide.html#support">Support</a>
       </nav>
       <div class="header-actions">
-        <button class="theme" type="button" hidden aria-label="Appearance: system. Change appearance." title="Change appearance"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#theme"/></svg></button>
+        <button class="theme" type="button" hidden aria-label="Appearance: light. Change appearance." title="Change appearance"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#theme"/></svg></button>
         <a class="button small primary" href="#download">Download</a>
       </div>
     </div>
   </header>
   <main id="main" tabindex="-1">
-    <section class="hero wrap" aria-labelledby="hero-title">
-      <div class="hero-content">
-        <h1 id="hero-title">Your Android.<br>Right in Finder.</h1>
-        <p class="lede">Browse Android storage in Finder and copy files to your Mac over a USB cable.</p>
-        <div class="buttons">
-          <a class="button primary" href="#download">Download status</a>
-          <a class="text-link" href="guide.html#compatibility">Check compatibility <span aria-hidden="true">→</span></a>
-        </div>
-        <p class="hero-note">In development · Public downloads pending</p>
+    <section id="features" class="journey" aria-labelledby="hero-title">
+      <div class="opening">
+      <div class="hardware">
+        <img class="studio" src="assets/macbook-studio.webp" width="1536" height="1024" alt="Space-black MacBook and Android phone connected by a braided red USB-C cable." fetchpriority="high">
+        <svg class="braid-glint" viewBox="0 0 1536 1024" aria-hidden="true"><path pathLength="1" d="M298 918 C323 958 367 990 428 985 C494 981 534 954 514 907 C495 862 430 828 382 785 C342 747 331 711 387 692"/></svg>
       </div>
-      <figure class="product-figure">
-        <div class="bridge">
-          <div class="bridge-top"><strong>Android storage in Finder</strong></div>
-          <div class="bridge-columns">
-            <div class="bridge-location">
-              <p>Locations</p>
-              <div><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#phone"/></svg> Android</div>
-              <small>USB · Read only</small>
-            </div>
-            <div class="bridge-steps">
-              <details name="bridge-stage" open><summary>Connect by USB</summary><p>Use a data cable and unlock your phone.</p></details>
-              <details name="bridge-stage"><summary>Choose File Transfer</summary><p>Choose File Transfer on Android and approve file access if prompted.</p></details>
-              <details name="bridge-stage"><summary>Browse and copy</summary><p>Look under Locations in Finder. Copy a supported file to a folder on your Mac.</p></details>
-            </div>
+      <div class="hero-type wrap">
+        <p class="technical">Android &nbsp;⟷&nbsp; macOS</p>
+        <h1 id="hero-title"><span>Your Android.</span><br><em>Right in Finder.</em></h1>
+        <p>Browse your phone’s folders and copy files to your Mac over USB.</p>
+        <button class="open-finder" type="button" hidden>Explore Finder <span aria-hidden="true">↗</span></button>
+        <span class="scroll-cue" hidden aria-hidden="true">Scroll <span>↓</span></span>
+        <noscript><a href="guide.html#documentation">Read the USB walkthrough</a></noscript>
+      </div>
+
+      <div class="cable-caption" hidden><p class="technical">USB File Transfer</p><p>Unlock your Android and choose File Transfer.</p></div>
+      <section class="finder-desktop" aria-label="Interactive Finder with sample files" hidden>
+        <header class="menubar"><strong>Finder</strong><span>Mountora</span><button class="disconnect" type="button">Back to overview</button></header>
+        <div class="finder-layout"><nav class="locations" aria-label="Finder locations"><small>Locations</small><button data-location="Android">Android</button><button data-location="Mac">My Mac</button></nav>
+        <div class="finder-content"><div class="finder-toolbar"><button class="back" aria-label="Go up one folder">‹</button><h2 id="folder-title"></h2></div><div class="finder-files"></div></div></div>
+        <footer class="finder-status"><span class="folder-path"></span><span class="feedback" role="status"></span><span>Sample files · isolated beta</span></footer>
+      </section>
+    </div>
+    </section>
+    <section id="native" aria-labelledby="native-title" class="native">
+      <div class="wrap">
+        <div class="copy-walkthrough">
+          <div class="copy-intro">
+            <p class="technical">USB file transfer</p>
+            <h2 id="native-title">Copy a photo to your Mac.</h2>
+            <p>Unlock Android, select <strong>File Transfer</strong>, and choose the phone under Finder’s <strong>Locations</strong>. Drag the photo into a local folder such as <strong>Pictures</strong>.</p>
+            <p><a href="guide.html#documentation">Read the Finder walkthrough ↗</a></p>
           </div>
+          <img class="walkthrough-art half-laptop" src="assets/half-laptop.webp" alt="Close-up of the red USB cable connecting an Android phone and MacBook." width="880" height="637" loading="lazy">
         </div>
-        <figcaption>Interactive concept illustration. Finder’s device label can vary.</figcaption>
+      </div>
+    </section>
+    <section id="privacy" class="privacy wrap" aria-labelledby="privacy-title">
+      <header class="privacy-heading"><p class="technical">Privacy</p><h2 id="privacy-title">Between your<br>phone and Mac.</h2></header>
+      <figure class="privacy-route" aria-label="Your files travel directly over USB from Android’s DCIM folder to Pictures on your Mac.">
+        <div class="route-track" aria-hidden="true">
+          <span class="mobile-route-label">your files</span>
+        <svg viewBox="-38 -20 856 215" aria-hidden="true">
+          <defs>
+            <path id="usb-route" pathLength="1" d="M26 114 C118 114 157 143 235 143 C327 143 387 51 349 35 C302 15 287 154 403 151 C492 149 517 56 478 50 C428 42 453 138 548 136 S666 114 754 114"/>
+          </defs>
+          <g fill="none" stroke-linecap="round">
+            <use href="#usb-route" transform="translate(0 3)" stroke="currentColor" stroke-opacity=".12" stroke-width="10"/>
+            <use href="#usb-route" stroke="#952d22" stroke-width="9"/>
+            <use href="#usb-route" stroke="#ed5c41" stroke-width="5.5"/>
+            <use href="#usb-route" stroke="#802321" stroke-width="4" stroke-dasharray=".001 .0037" opacity=".48"/>
+          </g>
+          <g fill="var(--page)" stroke="currentColor" stroke-width="2">
+            <circle cx="26" cy="114" r="8"/><circle cx="754" cy="114" r="8"/>
+          </g>
+          <g fill="#cf4934"><circle cx="26" cy="114" r="3"/><circle cx="754" cy="114" r="3"/></g>
+          <g class="route-marker" transform="translate(754 114)">
+            <text class="route-label" y="-17" text-anchor="middle">your files</text>
+            <g class="route-arrow"><path d="M12 0 -8 -8 -4 0 -8 8 Z"/></g>
+          </g>
+        </svg>
+        </div>
+        <figcaption aria-hidden="true"><span>Android<small>DCIM</small></span><span>My Mac<small class="route-destination is-arrived">Pictures</small></span></figcaption>
       </figure>
+      <div class="privacy-copy"><p>Follow your files from DCIM on Android to Pictures on your Mac. They travel directly between the two devices over USB.</p>
+        <p>The website preview uses sample files and never requests access to your phone or Mac storage.</p><a class="text-link" href="legal/privacy.html">Read the privacy policy ↗</a></div>
     </section>
-    <section id="features" class="section wrap" aria-labelledby="features-title">
-      <div class="editorial"><div><h2 id="features-title">What works today</h2><p class="section-intro">Observed in development testing. Supported device and macOS combinations are still being verified.</p></div>
-      <dl class="sheet">
-        <div><dt>USB connection</dt><dd>Android File Transfer uses Media Transfer Protocol (MTP).</dd></div>
-        <div><dt>Storage browsing</dt><dd>Open exposed folders in Finder with read-only access.</dd></div>
-        <div><dt>Copies to Mac</dt><dd>Copy supported files from Android. Large-file limits are still being verified.</dd></div>
-      </dl></div>
-    </section>
-    <section id="download" class="section surface" aria-labelledby="download-title">
-      <div class="wrap split">
-        <div><h2 id="download-title">Get MacdroidBridge</h2><p class="section-intro">Public installers are pending release approval. Approved versions will be listed here with their SHA-256 checksums.</p><a class="text-link" href="guide.html#installation">Read the installation guide <span aria-hidden="true">→</span></a></div>
+    <section id="download" aria-labelledby="download-title"><div class="wrap release">
+      <div class="release-copy"><p class="technical">Downloads</p><h2 id="download-title">Bring Android<br>to your Mac.</h2><p>Free open beta for Apple silicon Macs running macOS 26 or later. This build is unnotarized. Independent clean-Mac installation validation is pending. Back up important files and test with copies.</p><a class="button release-guide" href="guide.html#installation">Read the installation guide <span aria-hidden="true">↗</span></a></div>
         <div class="channels">
           <article><div><h3>Stable</h3><p>General release</p></div><button type="button" disabled data-channel="stable">Unavailable</button><a class="button secondary release-link" data-download="stable" hidden>Release &amp; checksum</a></article>
-          <article><div><h3>Beta</h3><p>Early access</p></div><button type="button" disabled data-channel="beta">Unavailable</button><a class="button secondary release-link" data-download="beta" hidden>Release &amp; checksum</a></article>
+          <article><div><h3>Beta</h3><p>Mountora 0.2 (build 3) · <a href="https://github.com/pramitm1910-droid/MacdroidBridge/releases/tag/v0.1.0-beta.1">Release notes</a> · <a href="https://github.com/pramitm1910-droid/MacdroidBridge/releases/download/v0.1.0-beta.1/SHA256SUMS">SHA-256</a></p></div><a class="button secondary release-link" data-download="beta" href="https://github.com/pramitm1910-droid/MacdroidBridge/releases/download/v0.1.0-beta.1/Mountora-Beta-Installer.zip">Download Beta for Mac</a></article>
         </div>
       </div>
-    </section>
-    <section id="roadmap" class="section wrap" aria-labelledby="roadmap-title">
-      <h2 id="roadmap-title">In progress and planned</h2>
-      <dl class="sheet roadmap">
-        <div><dt>In development</dt><dd>Connection recovery after a cable disconnect or session interruption.</dd></div>
-        <div><dt>Still being verified</dt><dd>Consistent device naming in Finder, large-file partial reads (Partial64) and recovery acceptance.</dd></div>
-        <div><dt>Planned</dt><dd>Uploads, folder creation, rename, move and delete for bidirectional file management.</dd></div>
-      </dl>
-    </section>
-    <section id="changelog" class="section compact surface" aria-labelledby="changelog-title">
-      <div class="wrap split"><div><h2 id="changelog-title">Release history</h2></div><p class="section-intro">No public releases yet. Release notes will list verified changes, supported configurations and known limitations.</p></div>
     </section>
   </main>
   <footer class="footer">
     <div class="wrap footer-inner">
-      <div><a class="brand" href="./"><img src="assets/mark.svg" width="32" height="32" alt="">MacdroidBridge</a><p>An independent project. Apple and Google do not sponsor or endorse it.</p></div>
-      <nav aria-label="Footer"><a href="#roadmap">Roadmap</a><a href="#changelog">Changelog</a><a href="guide.html#privacy">Privacy</a><a href="guide.html#support">Support</a><a href="guide.html#security">Security</a></nav>
+      <div><a class="brand" href="./"><img src="assets/mark.svg" width="32" height="32" alt="">Mountora</a><p>An independent project. Apple and Google do not sponsor or endorse it.</p></div>
+      <nav aria-label="Footer"><a href="https://github.com/pramitm1910-droid/MacdroidBridge/releases">Releases</a><a href="legal/index.html">Legal</a><a href="legal/privacy.html">Privacy</a><a href="guide.html#support">Support</a><a href="guide.html#security">Security</a></nav>
     </div>
+    <a class="endmark" href="#main" aria-label="Mountora, back to top"><span>Mount</span><em>ora</em><b aria-hidden="true">↗</b></a>
   </footer>
 </body>
 </html>

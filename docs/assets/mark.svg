@@ -1,7 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MacdroidBridge mark">
-  <rect x="2" y="2" width="60" height="60" rx="17" fill="#4f46db"/>
-  <path d="M13 39h10l10-17h18m-38 0h10l10 17h18" fill="none" stroke="#d4d6ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M23 39l10-17m-10 0 10 17" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
-  <circle cx="49" cy="22" r="4" fill="#fff"/>
-  <circle cx="49" cy="39" r="4" fill="#fff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+<title>Mountora</title>
+<path d="M19 94V54c0-15 10-24 22-24 12 0 20 12 23 22 5-13 12-22 24-22 13 0 22 10 22 24v26" stroke="#B93624" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M102 78h16v11a5 5 0 0 1-5 5h-6a5 5 0 0 1-5-5zM106 94h8v9h-8z" fill="#B93624"/>
 </svg>

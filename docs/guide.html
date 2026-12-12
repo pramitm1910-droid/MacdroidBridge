@@ -1,30 +1,32 @@
 <!DOCTYPE html>
-<html lang="en" data-repo="">
+<html lang="en" data-theme="light" data-repo="">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="MacdroidBridge user guide for USB File Transfer, Finder browsing, compatibility, troubleshooting, privacy and support.">
+  <meta name="description" content="Mountora user guide for USB File Transfer, Finder browsing, compatibility, troubleshooting, privacy and support.">
   <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://pramitm1910-droid.github.io/MacdroidBridge/guide.html">
+  <meta property="og:url" content="https://pramitm1910-droid.github.io/MacdroidBridge/guide.html">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="MacdroidBridge">
-  <meta property="og:title" content="MacdroidBridge guide and support">
+  <meta property="og:site_name" content="Mountora">
+  <meta property="og:title" content="Mountora guide and support">
   <meta property="og:description" content="Learn about installation, compatibility, USB and Finder troubleshooting, and private security reporting.">
-  <meta property="og:image" content="assets/social-preview.png">
-  <meta property="og:image:alt" content="MacdroidBridge — Your Android. Right in Finder.">
+  <meta property="og:image" content="https://pramitm1910-droid.github.io/MacdroidBridge/assets/social-preview.png">
+  <meta property="og:image:alt" content="Mountora — Your Android. Right in Finder.">
   <meta name="twitter:card" content="summary_large_image">
-  <title>Guide and support — MacdroidBridge</title>
+  <title>Guide and support — Mountora</title>
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/site.css">
-  <script src="assets/site.js" defer></script>
+  <link rel="stylesheet" href="assets/site.css?v=studio-paper-4">
+  <script src="assets/site.js?v=studio-paper-4" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="header">
     <div class="wrap bar">
-      <a class="brand" href="./"><img src="assets/mark.svg" width="36" height="36" alt="">MacdroidBridge</a>
-      <nav aria-label="Main navigation"><a href="./#features">Features</a><a href="guide.html" aria-current="page">Guide</a><a href="#support">Support</a></nav>
+      <a class="brand" href="./"><img src="assets/mark.svg" width="36" height="36" alt="">Mountora</a>
+      <nav aria-label="Main navigation"><a href="./#features">Walkthrough</a><a href="guide.html" aria-current="page">Guide</a><a href="#support">Support</a></nav>
       <div class="header-actions">
-        <button class="theme" type="button" hidden aria-label="Appearance: system. Change appearance." title="Change appearance"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#theme"/></svg></button>
+        <button class="theme" type="button" hidden aria-label="Appearance: light. Change appearance." title="Change appearance"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#theme"/></svg></button>
         <a class="button small primary" href="./#download">Download</a>
       </div>
     </div>
@@ -34,8 +36,12 @@
     <div class="wrap guide-grid">
       <nav class="guide-nav" aria-label="On this page"><strong>On this page</strong><a href="#installation">Installation</a><a href="#compatibility">Compatibility</a><a href="#documentation">Browse in Finder</a><a href="#troubleshooting">Troubleshooting</a><a href="#faq">FAQ</a><a href="#privacy">Privacy</a><a href="#support">Support</a><a href="#security">Security reporting</a></nav>
       <div class="guide-content">
-        <section id="installation"><h2>Installation</h2><p>Public installers are pending. An approved GitHub Release will include a versioned disk image, checksum and installation instructions.</p><p>The planned flow uses a graphical installer and sets up the background Agent with your approval. Follow the release’s compatibility and removal instructions. Keep macOS security settings enabled.</p><a class="text-link" href="./#download">Check download status <span aria-hidden="true">→</span></a></section>
-        <section id="compatibility"><h2>Compatibility</h2><dl class="requirements"><div><dt>Android</dt><dd>A phone that exposes storage through USB File Transfer (MTP).</dd></div><div><dt>Cable</dt><dd>A data-capable USB cable. Start with a direct connection to the Mac.</dd></div><div><dt>Mac</dt><dd>A supported macOS version and Mac architecture. The public compatibility matrix is pending.</dd></div></dl><p>Check the release notes for tested combinations and file size limits before installing.</p></section>
+        <section id="installation"><h2>Install the open beta</h2><p>Mountora 0.2 (build 3), distributed as v0.1.0-beta.1, is ad hoc signed and unnotarized. Independent installation validation on a clean Mac is pending. Back up important files and begin with disposable copies.</p>
+          <ol><li>Download the <a href="https://github.com/pramitm1910-droid/MacdroidBridge/releases/download/v0.1.0-beta.1/Mountora-Beta-Installer.zip">installer ZIP</a> and <a href="https://github.com/pramitm1910-droid/MacdroidBridge/releases/download/v0.1.0-beta.1/SHA256SUMS">SHA256SUMS</a> into the same folder. In Terminal, open that folder (for example, <code>cd ~/Downloads</code>) and run <code>shasum -a 256 -c SHA256SUMS</code>. Expect <code>Mountora-Beta-Installer.zip: OK</code>. The expected installer digest is <code style="overflow-wrap:anywhere">5884bacc2b012162a11f62d20982e92bfd1b331a6ed2d0d3a8ad6f5018bea068</code>. Stop if verification fails.</li>
+          <li>Expand the ZIP in Finder and double-click Mountora-Beta-Installer. If macOS blocks it because the developer cannot be verified, and you trust this verified download, open <strong>System Settings → Privacy &amp; Security → Open Anyway</strong> for this specific app. Confirm Open when prompted. Keep Gatekeeper enabled. Stop on malware, damage or managed-policy warnings. <a href="https://support.apple.com/en-us/102445">Apple’s instructions</a></li>
+          <li>Disconnect Android and quit any previous beta. Select the install or upgrade action in the installer, then <strong>Open Menu Bar Beta</strong>. If the menu bar app separately prompts for approval, use the same app-specific procedure. Connect your unlocked phone and select File Transfer.</li></ol>
+          <h3>Uninstall or recover</h3><p>Finish transfers, eject the phone in Finder, unplug it and quit Mountora. Reopen this installer. Choose <strong>Rollback</strong> to return to a retained previous version if available, or <strong>Uninstall</strong> to deactivate the beta. After uninstall, <strong>Restore Candidate</strong> can reactivate a retained recovery copy. Reopen the menu bar app after restoration. Restore damaged user files from your own backup.</p></section>
+        <section id="compatibility"><h2>Compatibility</h2><dl class="requirements"><div><dt>Android</dt><dd>A phone that exposes storage through USB File Transfer (MTP).</dd></div><div><dt>Cable</dt><dd>A data-capable USB cable. Start with a direct connection to the Mac.</dd></div><div><dt>Mac</dt><dd>Apple silicon and macOS 26 or later. The recorded test host ran macOS 26.6.2.</dd></div></dl><p>The CPH2603 passed Finder browsing and a 512 KiB write, rename and verified readback. The Samsung SM-S721B passed automatic mounting and browsing. Other models and larger physical transfers are unverified.</p></section>
         <section id="documentation"><h2>Browse in Finder</h2><ol><li>Unlock your phone and connect it to your Mac by USB.</li><li>Select <strong>File Transfer</strong> in Android’s USB options. Approve access to phone data if prompted and you trust the Mac.</li><li>Open Finder and check <strong>Locations</strong>. Browse available Android storage and copy a file to a local folder. The device label can vary.</li><li>Wait for copies to finish. Eject in Finder when available, then unplug.</li></ol></section>
         <section id="troubleshooting"><h2>Troubleshooting</h2>
           <details><summary>The phone only charges</summary><p>Try a known data-capable cable and a direct USB port. Unlock the phone, open its USB notification or settings, and select File Transfer. Confirm the data-access prompt if it appears.</p></details>
@@ -44,19 +50,19 @@
           <details><summary>macOS blocks launch or asks for approval</summary><p>Keep Gatekeeper and other macOS protections enabled. Use the approved release and its installation guide. If macOS still blocks launch, stop and check the project’s support guidance.</p></details>
         </section>
         <section id="faq"><h2>FAQ</h2>
-          <details><summary>Can I edit phone files from Finder?</summary><p>Current access is read-only. Upload, create folder, rename, move and delete are planned.</p></details>
+          <details><summary>Can I edit phone files from Finder?</summary><p>The writable beta supports creating files and folders on exposed storage. In-place overwrite and automatic transfer resume are unsupported. Review its <a href="legal/beta-disclaimer.html">beta limitations</a> and <a href="legal/data-safety.html">backup guidance</a>.</p></details>
           <details><summary>Do I need Wi-Fi or USB debugging?</summary><p>USB file browsing uses Android’s File Transfer mode and a data-capable cable. It does not require Wi-Fi or USB debugging.</p></details>
-          <details><summary>Will very large files copy?</summary><p>Large-file partial reads remain under validation. Use the tested limits listed by each approved release once available.</p></details>
+          <details><summary>Will very large files copy?</summary><p>Large-file partial reads remain under validation. Use small, disposable files for initial testing. Interrupted copies may leave partial files.</p></details>
         </section>
-        <section id="privacy"><h2>Privacy</h2><p>The website uses no analytics, cookies, local storage, advertising, remote fonts or third-party scripts. The hosting provider may process standard request data. Links to GitHub use GitHub’s privacy practices.</p><p>USB file browsing is designed to run locally between your Mac and phone. Release-specific diagnostic behavior will be documented before an installer is offered. Share only redacted support summaries.</p></section>
-        <section id="support"><h2>Support</h2><p>Use Discussions for questions and Issues for reproducible bugs when the public repository is available. Include your macOS version, Mac architecture, Android version, app version and steps to reproduce.</p><p>Keep serial numbers, full local paths, account details, device files and raw logs out of public posts.</p><p data-support-pending>Public support channels are pending.</p><div class="buttons"><a class="button secondary" data-route="discussions" hidden>Discussions</a><a class="button secondary" data-route="issues" hidden>Report a bug</a></div></section>
-        <section id="security"><h2>Security reporting</h2><p>Send suspected vulnerabilities through GitHub’s private reporting form once it is enabled. Include the affected version, expected and observed behavior, and the impact. Keep any sensitive evidence private and redact it before sharing.</p><p data-security-pending>A private reporting link is pending.</p><a class="button secondary" data-route="security" hidden>Report privately on GitHub</a></section>
+        <section id="privacy"><h2>Privacy</h2><p>The website uses no analytics, cookies, local storage, advertising, remote fonts or third-party scripts. The hosting provider may process standard request data. Links to GitHub use GitHub’s privacy practices.</p><p>USB file browsing is designed to run locally between your Mac and phone. Connection stages and error codes can appear in local macOS logs. Directory listings can use private temporary storage on the Mac. Share only redacted support summaries.</p></section>
+        <section id="support"><h2>Support</h2><p>Feedback is optional. Send questions and reproducible bugs by email or GitHub Issues. Include your macOS version, Mac architecture, Android version, app version and steps to reproduce.</p><p>Keep serial numbers, full local paths, account details, device files and raw logs out of public posts.</p><p><a href="mailto:cordlark@gmail.com">cordlark@gmail.com</a> · <a href="https://github.com/pramitm1910-droid/MacdroidBridge/issues">GitHub Issues</a></p><div class="buttons"><a class="button secondary" data-route="discussions" hidden>Discussions</a><a class="button secondary" data-route="issues" hidden>Report a bug</a></div></section>
+        <section id="security"><h2>Security reporting</h2><p>Send suspected vulnerabilities privately to cordlark@gmail.com. Include the affected version, expected and observed behavior, and the impact. Keep any sensitive evidence private and redact it before sharing.</p><p data-security-pending>A private reporting link is pending.</p><a class="button secondary" data-route="security" hidden>Report privately on GitHub</a></section>
       </div>
     </div>
   </main>
   <footer class="footer"><div class="wrap footer-inner">
-    <div><a class="brand" href="./"><img src="assets/mark.svg" width="32" height="32" alt="">MacdroidBridge</a><p>An independent project. Apple and Google do not sponsor or endorse it.</p></div>
-    <nav aria-label="Footer"><a href="#privacy">Privacy</a><a href="#support">Support</a><a href="#security">Security</a></nav>
+    <div><a class="brand" href="./"><img src="assets/mark.svg" width="32" height="32" alt="">Mountora</a><p>An independent project. Apple and Google do not sponsor or endorse it.</p></div>
+    <nav aria-label="Footer"><a href="legal/index.html">Legal</a><a href="#privacy">Privacy</a><a href="#support">Support</a><a href="#security">Security</a></nav>
   </div></footer>
 </body>
 </html>
