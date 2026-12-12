@@ -107,6 +107,8 @@
 .channels p,.channels button { color:var(--muted); }
 .channels button { border-color:#666970; }
 .channels .release-link { color:var(--accent); }
+.channels .beta-compatibility { grid-column:1/-1; max-width:56ch; display:grid; gap:.55rem; }
+.channels .beta-compatibility a { color:var(--accent); }
 @media(max-width:760px) {
  .release-copy,.channels { display:block; }
  .release-copy p:not(.technical) { margin-top:1rem; }
