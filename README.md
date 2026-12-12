@@ -1,29 +1,21 @@
-# <img src="docs/website/mark.svg" width="32" height="32" alt=""> MacdroidBridge
+# Mountora
 
-**Your Android. Right in Finder.**
+Mountora brings compatible Android storage into Finder over USB so you can browse and copy files on your Mac.
 
-MacdroidBridge is a macOS utility in development for browsing Android storage over USB and copying files to your Mac. It uses Android File Transfer (MTP). Finder access is read-only.
+[Website](https://pramitm1910-droid.github.io/MacdroidBridge/) · [Download the open beta](https://github.com/pramitm1910-droid/MacdroidBridge/releases/tag/v0.1.0-beta.1) · [Installation guide](https://pramitm1910-droid.github.io/MacdroidBridge/guide.html#installation)
 
-[Official website](https://pramitm1910-droid.github.io/MacdroidBridge/) · [Installation guide](https://pramitm1910-droid.github.io/MacdroidBridge/guide.html#installation) · [Support](SUPPORT.md)
+## Open beta
 
-![MacdroidBridge website on desktop, showing the read-only USB walkthrough](docs/website/desktop.png)
+The free public beta is **v0.1.0-beta.1**. The app displays version **0.2 (build 3)**. Download the installer ZIP from the release and verify it against the published SHA-256 before opening it. The installer is unnotarized. Independent clean-Mac installation validation of the final build is pending. Back up important files and start with disposable copies. [Installation and recovery instructions](https://pramitm1910-droid.github.io/MacdroidBridge/guide.html#installation)
 
-The Finder walkthrough is a concept illustration. Finder’s device label can vary. [View the website in mobile dark mode](docs/website/mobile-dark.png).
+## Compatibility
 
-## Compatibility and installation
+Mountora requires an Apple silicon Mac running macOS 26 or later and a data-capable USB cable.
 
-Use an Android phone that exposes storage through USB File Transfer (MTP) and a data-capable USB cable. The supported macOS versions, Mac architectures, and Android configurations are still being verified. Check the [compatibility guide](https://pramitm1910-droid.github.io/MacdroidBridge/guide.html#compatibility) for the current status.
+Mountora supports compatible Android devices using USB File Transfer (MTP). Tested on selected Android devices. Compatibility with additional models is being evaluated during the public beta.
 
-Public installers are pending. Stable and Beta downloads are both disabled. Approved versions will include a disk image, checksum, and installation instructions. [Check download status](https://pramitm1910-droid.github.io/MacdroidBridge/#download)
+Previous physical testing covered the Samsung Galaxy S24 FE (SM-S721B) and OPPO F25 Pro 5G (CPH2603). [Test coverage and limitations](https://pramitm1910-droid.github.io/MacdroidBridge/guide.html#compatibility)
 
-## Development status
+## Feedback
 
-| Status | Scope |
-| --- | --- |
-| Observed in development | USB/MTP connection, read-only Finder browsing, and supported Android-to-Mac file copies. |
-| Still being verified | Consistent device naming in Finder, large-file partial reads (Partial64), and connection recovery acceptance. |
-| Planned | Uploads, folder creation, rename, move, and delete. |
-
-For connection problems, start with the [troubleshooting guide](https://pramitm1910-droid.github.io/MacdroidBridge/guide.html#troubleshooting). Use the [security policy](SECURITY.md) for suspected vulnerabilities.
-
-MacdroidBridge is independent. Apple and Google do not sponsor or endorse it. Software licensing terms are pending.
+Share your Android device model, macOS version and any issues you encountered. [Support and feedback](SUPPORT.md) · [Private security reporting](SECURITY.md) · [Legal and license information](https://pramitm1910-droid.github.io/MacdroidBridge/legal/)
